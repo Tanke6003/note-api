@@ -1,0 +1,25 @@
+{
+  "name": "note-api",
+  "version": "1.0.0",
+  "description": "Note API to practice backend development with Clean Architecture, SOLID principles, databases, and Redis.",
+  "main": "index.js",
+ "scripts": {
+  "build": "tsc",
+  "start": "node dist/index.js",
+  "dev": "ts-node src/index.ts"
+},
+  "keywords": [  "api",
+    "typescript",
+    "clean-architecture",
+    "solid",
+    "redis",
+    "notes"],
+  "author": "Tanke6003",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.10.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
